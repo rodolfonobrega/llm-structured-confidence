@@ -2,6 +2,8 @@
 
 Extract path-aware confidence scores from LLM structured JSON outputs using token-level log-probabilities.
 
+![Token logprob alignment and per-field confidence scoring](docs/img/workflow.gif)
+
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 [![Python](https://img.shields.io/badge/Python->=3.10-3776ab?style=flat-square)](https://www.python.org)
 [![PyPI](https://img.shields.io/pypi/v/llm-structured-confidence?style=flat-square&cacheSeconds=60)](https://pypi.org/project/llm-structured-confidence/)
